@@ -1,25 +1,24 @@
 # Anubhav Dubey
 
-**AI/ML Engineer · Backend Developer · Cybersecurity Enthusiast**
+**Machine Learning Engineer · NLP Enthusiast**
 
 I build AI-driven systems, backend services, and practical tools focused on automation, intelligent analysis, and security.
 
 - 🎓 B.Tech Computer Science student at MRIIRS (2024–2028)
-- 🧠 Interested in applied machine learning, autonomous agents, and cybersecurity
-- 🛠️ Working with Python, Java, JavaScript, and SQL
+- 🧠 Interested in applied machine learning, autonomous agents, and NLP
+- 🛠️ Working with Python and SQL
 - 🔍 Exploring reliable ML systems, anomaly detection, and malware analysis
 
 ## Core Skills
 
 | Area | Skills |
 |---|---|
-| **Programming** | Python, Java, C, JavaScript, R |
+| **Programming** | Python, Java, C, JavaScript |
 | **AI & Machine Learning** | Machine learning, anomaly detection, model evaluation, NLP, AI agents |
-| **Cybersecurity** | Malware analysis, static analysis, threat detection, security monitoring |
 | **Backend & APIs** | Node.js, Express.js, REST APIs |
 | **Databases** | PostgreSQL, MySQL, MongoDB |
 | **Frontend** | React, HTML, CSS |
-| **Data & Analytics** | Tableau, data analysis, scikit-learn |
+| **Data & Analytics** | Data analysis, scikit-learn |
 | **Tools & Platforms** | Git, GitHub, Linux, Ollama |
 
 ## Selected Projects
@@ -32,7 +31,7 @@ I build AI-driven systems, backend services, and practical tools focused on auto
 
 ## Currently Learning
 
-Advanced DSA in Java, practical ML engineering, cloud infrastructure, and CI/CD.
+Advanced DSA in Python, practical ML engineering, cloud infrastructure, and CI/CD.
 
 ## Connect
 
