@@ -7,22 +7,24 @@ I build AI-driven systems, backend services, and practical tools focused on auto
 - 🎓 B.Tech Computer Science student at MRIIRS (2024–2028)
 - 🧠 Interested in applied machine learning, autonomous agents, and NLP
 - 🛠️ Working with Python and SQL
-- 🔍 Exploring reliable ML systems, anomaly detection, and malware analysis
+- 🔍 Exploring reliable ML systems, uncertainty estimation, anomaly detection, and malware analysis
 
 ## Core Skills
 
 | Area | Skills |
 |---|---|
 | **Programming** | Python, Java, C, JavaScript |
-| **AI & Machine Learning** | Machine learning, anomaly detection, model evaluation, NLP, AI agents |
+| **AI & Machine Learning** | Machine learning, NLP, LLM evaluation, uncertainty estimation and calibration, anomaly detection, AI agents |
+| **ML Tooling** | PyTorch, Hugging Face Transformers, scikit-learn |
 | **Backend & APIs** | Node.js, Express.js, REST APIs |
 | **Databases** | PostgreSQL, MySQL, MongoDB |
 | **Frontend** | React, HTML, CSS |
-| **Data & Analytics** | Data analysis, scikit-learn |
+| **Data & Analytics** | Data analysis, model evaluation |
 | **Tools & Platforms** | Git, GitHub, Linux, Ollama |
 
 ## Selected Projects
 
+- **[HaluGuard](https://github.com/anubhhv/haluguard)** — Hallucination detection for LLMs. Combines token entropy, semantic entropy, and answer agreement into a calibrated confidence score, then decides when the model should abstain using a statistical risk-control procedure. Evaluated on TriviaQA (AUROC 0.81).
 - **[AgentOS](https://github.com/anubhhv/agentos)** — Autonomous AI agent system designed to understand goals and use tools to complete tasks.
 - **[Cipher](https://github.com/anubhhv/cipher)** — Static malware analysis engine that extracts file features to classify suspicious binaries without executing them.
 - **[Cybersecurity Monitoring System](https://github.com/anubhhv/cybersecurity-monitoring-system)** — AI-powered monitoring for threat detection, anomaly analysis, and security alerts.
