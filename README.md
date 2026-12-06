@@ -43,5 +43,3 @@ Advanced DSA in Python, practical ML engineering, cloud infrastructure, and CI/C
 
 ---
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=anubhhv&show_icons=true&theme=transparent&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anubhhv&layout=compact&theme=transparent&hide_border=true)
